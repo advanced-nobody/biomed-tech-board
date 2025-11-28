@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pacemakers - Biomedical Technology Board">
+    <title>Pacemakers | Biomedical Technology Board</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫀</text></svg>">
+</head>
+<body style="opacity: 0; transition: opacity 0.4s ease;">
+    <div class="page-transition-overlay"></div>
+    
+    <div class="animated-bg">
+        <div class="floating-blob blob-1"></div>
+        <div class="floating-blob blob-2"></div>
+        <div class="floating-blob blob-3"></div>
+    </div>
+    
+    <div id="particles-container"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+                <span>BioMed Tech</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pacemakers.html" class="active">Pacemakers</a></li>
+                <li><a href="defibrillators.html">Defibrillators</a></li>
+                <li><a href="electrosurgery.html">Electrosurgery</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="hero-shapes">
+            <div class="hero-shape hero-shape-1"></div>
+            <div class="hero-shape hero-shape-2"></div>
+            <div class="hero-shape hero-shape-3"></div>
+            <div class="hero-shape hero-shape-4"></div>
+        </div>
+        <div class="page-hero-content">
+            <h1>Pacemakers</h1>
+            <p>Electronic guardians of the heart rhythm</p>
+        </div>
+    </section>
+
+    <section class="hero-image-section">
+        <div class="hero-image-container scroll-reveal">
+            <img src="pacemaker.jpg" alt="Pacemaker Diagram" class="diagram-img">
+
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="content-container">
+            <div class="stats-section scroll-reveal">
+                <h2 class="stats-section-title">Key Stats</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="3000000">0</div>
+                        <div class="stat-label">Annual Implants</div>
+                        <div class="stat-caption">Approximate pacemakers implanted worldwide each year.</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="10">0</div>
+                        <div class="stat-label">Typical Battery Life</div>
+                        <div class="stat-caption">Average battery lifespan in years.</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="99.5">0</div>
+                        <div class="stat-label">Device Reliability (%)</div>
+                        <div class="stat-caption">Percentage of devices functioning without major failure.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                        </svg>
+                    </div>
+                    <h2>Anatomy & Physiology</h2>
+                </div>
+                    <img src="Gemini_Generated_Image_7q7yd27q7yd27q7y.png" alt="Heart anatomy showing cardiac conduction system" class="content-image">
+                <p><strong>Cardiac Conduction System:</strong> The heart's electrical activity originates in the <strong>sinoatrial (SA) node</strong>, located in the right atrium, which acts as the natural pacemaker generating 60-100 impulses per minute (Guyton & Hall, 2020). These electrical signals travel through the atria, causing atrial contraction, then reach the <strong>atrioventricular (AV) node</strong>, which delays the impulse to allow complete atrial emptying before ventricular contraction. The signal then propagates through the <strong>Bundle of His</strong> and <strong>Purkinje fibers</strong>, distributing the electrical impulse throughout the ventricles, resulting in coordinated ventricular contraction and blood ejection (Klabunde, 2012).</p>
+                <p><strong>Pacemaker Function:</strong> When the SA node fails (sick sinus syndrome) or AV conduction is blocked, pacemakers monitor the heart's intrinsic electrical activity through sensing electrodes and deliver precisely timed electrical impulses to restore normal rhythm (Epstein et al., 2013). The device measures the interval between heartbeats and intervenes when the rate falls below a programmed threshold, ensuring adequate cardiac output and preventing symptoms like syncope, fatigue, and heart failure (Tracy et al., 2013).</p>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h2>Must-Know Information</h2>
+                </div>
+                <ul>
+                    <li><strong>Primary Function:</strong> Maintain adequate heart rate when the natural pacemaker (SA node) fails or when conduction blocks prevent normal electrical propagation</li>
+                    <li><strong>Sensing Capability:</strong> Continuously monitors intrinsic cardiac electrical activity through electrodes; only delivers pacing when the heart rate falls below the programmed threshold</li>
+                    <li><strong>Pacing Modes:</strong> Programmable modes (VVI, DDD, DDDR) allow customization for single-chamber, dual-chamber, or rate-responsive pacing based on patient needs</li>
+                    <li><strong>Battery Technology:</strong> Lithium-iodine batteries typically last 7-15 years; battery depletion requires generator replacement surgery (Mond & Proclemer, 2011)</li>
+                    <li><strong>Lead System:</strong> Insulated wires (leads) transmit electrical impulses from the pulse generator to the heart muscle; can be placed in the atrium, ventricle, or both chambers (Ellenbogen et al., 2016)</li>
+                    <li><strong>Indications:</strong> Used for symptomatic bradycardia, complete heart block, sick sinus syndrome, and heart failure with conduction delays (Kusumoto et al., 2019)</li>
+                    <li><strong>Safety Considerations:</strong> MRI compatibility varies by model; electromagnetic interference from certain devices can affect function; regular follow-up required for programming adjustments (Russo et al., 2017)</li>
+                </ul>
+            </div>
+
+            
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 9V7h-2V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-2h2v-2h-2v-2h2v-2h-2V9h2zm-4 10H4V5h14v14zM6 13h5v4H6zm6-6h4v3h-4zM6 7h5v5H6zm6 4h4v6h-4z"/>
+                        </svg>
+                    </div>
+                    <h2>Base Technology / Instrumentation</h2>
+                </div>
+                <img src="paceer.png" alt="Pacemaker electronic circuitry and components" class="content-image">
+                <p><strong>How Pacemaker Components Work:</strong></p>
+                <ul>
+                    <li><strong>Pulse Generator:</strong> Contains a microcomputer and timing circuit that generates electrical impulses (typically 0.5-5V, 0.1-2ms duration) at programmed rates. The generator is hermetically sealed in a titanium case to protect electronics from body fluids (Ellenbogen et al., 2016).</li>
+                    <li><strong>Battery System:</strong> Lithium-iodine or lithium-carbon monofluoride batteries provide stable voltage (2.8V) over their lifespan. Battery voltage gradually decreases, and when it reaches end-of-life (EOL) threshold, the device signals the need for replacement (Mond & Proclemer, 2011).</li>
+                    <li><strong>Sensing Circuits:</strong> Amplify and filter intrinsic cardiac signals (P-waves from atria, R-waves from ventricles) detected by lead electrodes. The sensing amplifier uses bandpass filtering (10-50 Hz) to distinguish cardiac signals from noise and muscle artifacts (Swerdlow et al., 2017).</li>
+                    <li><strong>Pacing Algorithms:</strong> Rate-responsive pacemakers use sensors (accelerometers, minute ventilation, QT interval) to detect physical activity and adjust pacing rate accordingly. Advanced algorithms can distinguish between normal and abnormal rhythms (Ritter et al., 2012).</li>
+                    <li><strong>Intracardiac Leads:</strong> Insulated wires with electrodes at the tip that contact heart tissue. Leads can be unipolar (single electrode) or bipolar (two electrodes). The lead tip may be passive (tined) or active (screw-in) for fixation. Leads conduct both sensing signals to the generator and pacing impulses to the heart (Ellenbogen et al., 2016).</li>
+                    <li><strong>Telemetry System:</strong> Radiofrequency communication allows external programmers to read device data, adjust settings, and monitor battery status and lead impedance without surgery (Varma et al., 2015).</li>
+                </ul>
+            </div>
+
+            <div class="two-column-grid">
+                <div class="content-block scroll-reveal">
+                    <div class="content-block-header">
+                        <div class="content-block-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                        </div>
+                        <h2>Advantages</h2>
+                    </div>
+                    <ul>
+                        <li><strong>Life-Saving Intervention:</strong> Significantly improves survival and quality of life for patients with symptomatic bradycardia, reducing mortality rates by up to 50% in certain conditions (Lamas et al., 2002)</li>
+                        <li><strong>Reliable Performance:</strong> Modern pacemakers have >99% reliability over 5-year periods with minimal device-related complications (Mond & Proclemer, 2011)</li>
+                        <li><strong>Programmability:</strong> Non-invasive programming allows optimization of pacing parameters without surgery, adapting to changing patient needs (Tracy et al., 2013)</li>
+                        <li><strong>MRI Compatibility:</strong> Newer MRI-conditional pacemakers allow safe magnetic resonance imaging, expanding diagnostic capabilities (Russo et al., 2017)</li>
+                        <li><strong>Rate Responsiveness:</strong> Adaptive pacing adjusts heart rate based on physical activity, providing physiological heart rate response (Ritter et al., 2012)</li>
+                        <li><strong>Remote Monitoring:</strong> Telemetry systems enable continuous monitoring and early detection of problems, reducing hospital visits (Varma et al., 2015)</li>
+                        <li><strong>Long Battery Life:</strong> Current devices last 10-15 years, minimizing replacement surgeries (Mond & Proclemer, 2011)</li>
+                    </ul>
+                </div>
+
+                <div class="content-block scroll-reveal">
+                    <div class="content-block-header">
+                        <div class="content-block-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                            </svg>
+                        </div>
+                        <h2>Limitations</h2>
+                    </div>
+                    <ul>
+                        <li><strong>Lead Complications:</strong> Lead fractures, insulation breaks, or dislodgement can cause device malfunction; lead extraction is complex and risky (Wilkoff et al., 2009)</li>
+                        <li><strong>Infection Risk:</strong> Pocket infections or endocarditis occur in 1-3% of cases, often requiring complete device removal and antibiotic therapy (Sohail et al., 2007)</li>
+                        <li><strong>Battery Replacement:</strong> Generator replacement surgery required every 10-15 years, carrying surgical risks and costs (Mond & Proclemer, 2011)</li>
+                        <li><strong>Electromagnetic Interference:</strong> Strong magnetic fields, certain medical procedures (diathermy, MRI in non-compatible devices), and industrial equipment can interfere with function (Russo et al., 2017)</li>
+                        <li><strong>Pacemaker Syndrome:</strong> Loss of AV synchrony in single-chamber ventricular pacing can cause symptoms like fatigue, dizziness, and hypotension (Ellenbogen et al., 2016)</li>
+                        <li><strong>Cost:</strong> High initial cost ($10,000-$50,000) and ongoing maintenance expenses limit access in resource-poor settings (Reynolds et al., 2015)</li>
+                        <li><strong>Limited Lifespan:</strong> Despite long battery life, devices eventually require replacement, subjecting patients to repeated surgeries (Mond & Proclemer, 2011)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                        </svg>
+                    </div>
+                    <h2>Principal Applications</h2>
+                </div>
+                <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=400&fit=crop" alt="Pacemaker patient monitoring and cardiac rhythm management" class="content-image">
+                <ul>
+                    <li><strong>Atrioventricular (AV) Block:</strong> First-degree, second-degree (Mobitz I and II), and third-degree (complete) heart block where electrical signals from atria fail to reach ventricles, causing bradycardia and syncope (Kusumoto et al., 2019)</li>
+                    <li><strong>Sick Sinus Syndrome (SSS):</strong> Dysfunction of the SA node causing bradycardia, sinus pauses, or alternating bradycardia-tachycardia, requiring dual-chamber pacing (Epstein et al., 2013)</li>
+                    <li><strong>Bradyarrhythmias:</strong> Symptomatic slow heart rates (<60 bpm) causing fatigue, dizziness, exercise intolerance, or syncope that cannot be managed with medications (Kusumoto et al., 2019)</li>
+                    <li><strong>Cardiac Resynchronization Therapy (CRT):</strong> Biventricular pacing for heart failure patients with left bundle branch block to synchronize ventricular contraction and improve cardiac output (Tracy et al., 2013)</li>
+                    <li><strong>Post-Myocardial Infarction:</strong> Temporary or permanent pacing after heart attack if conduction system is damaged (Kusumoto et al., 2019)</li>
+                    <li><strong>Carotid Sinus Hypersensitivity:</strong> Pacing prevents syncope from excessive vagal stimulation (Epstein et al., 2013)</li>
+                    <li><strong>Long QT Syndrome:</strong> Pacing at higher rates can prevent dangerous arrhythmias in some forms of this condition (Epstein et al., 2013)</li>
+                </ul>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/>
+                        </svg>
+                    </div>
+                    <h2>Potential Improvements</h2>
+                </div>
+                <ul>
+                    <li><strong>Leadless Pacemakers:</strong> Self-contained devices implanted directly in the heart ventricle, eliminating lead-related complications (fractures, infections, dislodgement). Current limitations include single-chamber pacing only, but dual-chamber leadless systems are in development (Reddy et al., 2014).</li>
+                    <li><strong>Extended Battery Technologies:</strong> Research into nuclear-powered batteries, energy harvesting from cardiac motion (piezoelectric), and glucose fuel cells could extend device lifespan to 20+ years or eliminate battery replacement needs (Zurbuchen et al., 2013).</li>
+                    <li><strong>AI-Adaptive Pacing:</strong> Machine learning algorithms that continuously learn patient-specific patterns, predict arrhythmias, and automatically adjust pacing parameters for optimal hemodynamic response and energy efficiency (Hsu et al., 2018).</li>
+                    <li><strong>Wireless Charging:</strong> Transcutaneous energy transfer systems allowing battery recharging through the skin, potentially eliminating replacement surgeries. Current research focuses on safe, efficient power transfer without tissue heating (Ozeri & Shmilovitz, 2010).</li>
+                    <li><strong>Biocompatible Materials:</strong> Development of biodegradable or bioresorbable pacemakers that naturally dissolve after serving their purpose, reducing long-term complications (Boutry et al., 2019).</li>
+                    <li><strong>Remote Monitoring Enhancement:</strong> Integration with wearable devices and smartphone apps for continuous monitoring, early detection of issues, and reduced clinic visits (Varma et al., 2015).</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="comparison-section">
+        <div class="comparison-container">
+            <div class="comparison-header scroll-reveal">
+                <h2>1970s vs Today</h2>
+                <p>Evolution of pacemaker technology over five decades</p>
+                <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;"><strong>Similarities:</strong> Both eras use electrical stimulation to pace the heart, require surgical implantation, and depend on battery power. The fundamental principle of sensing and pacing remains unchanged.</p>
+            </div>
+            <div class="comparison-table-wrapper scroll-reveal">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>
+                                <span class="era-badge">1970s</span>
+                                Classic Era
+                            </th>
+                            <th>
+                                <span class="era-badge modern">Today</span>
+                                Modern Era
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Size</strong></td>
+                            <td>Large, bulky devices (~100g+)</td>
+                            <td>Miniaturized, some leadless models as small as a vitamin capsule (~2g)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Battery Life</strong></td>
+                            <td>2-3 years average</td>
+                            <td>10-15+ years with advanced lithium batteries</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pacing Modes</strong></td>
+                            <td>Single-chamber, fixed rate (VOO, AOO)</td>
+                            <td>Multi-chamber, rate-responsive, adaptive algorithms (DDD, DDDR, CRT)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Diagnostics</strong></td>
+                            <td>Minimal or none</td>
+                            <td>Continuous monitoring, remote telemetry, stored ECG data, arrhythmia detection</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Reliability</strong></td>
+                            <td>Frequent lead failures, limited sensing</td>
+                            <td>Highly reliable, MRI-compatible, advanced lead designs, leadless options</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div style="text-align: center;" class="scroll-reveal">
+                <a href="index.html" class="back-to-home">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                    </svg>
+                    Back to Home
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+                <span>Biomedical Technology Board</span>
+            </div>
+            <p>BI3015 — School of Engineering and Science • Tecnológico de Monterrey</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

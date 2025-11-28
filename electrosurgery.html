@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Electrosurgical Units - Biomedical Technology Board">
+    <title>Electrosurgical Units | Biomedical Technology Board</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+</head>
+<body style="opacity: 0; transition: opacity 0.4s ease;">
+    <div class="page-transition-overlay"></div>
+    
+    <div class="animated-bg">
+        <div class="floating-blob blob-1"></div>
+        <div class="floating-blob blob-2"></div>
+        <div class="floating-blob blob-3"></div>
+    </div>
+    
+    <div id="particles-container"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+                <span>BioMed Tech</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pacemakers.html">Pacemakers</a></li>
+                <li><a href="defibrillators.html">Defibrillators</a></li>
+                <li><a href="electrosurgery.html" class="active">Electrosurgery</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="hero-shapes">
+            <div class="hero-shape hero-shape-1"></div>
+            <div class="hero-shape hero-shape-2"></div>
+            <div class="hero-shape hero-shape-3"></div>
+            <div class="hero-shape hero-shape-4"></div>
+        </div>
+        <div class="page-hero-content">
+            <h1>Electrosurgical Units</h1>
+            <p>Precision cutting and coagulation through electrical energy</p>
+        </div>
+    </section>
+
+    <section class="hero-image-section">
+        <div class="hero-image-container scroll-reveal">
+            <img src="electros.jpg" alt="Modern surgical operating room">
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="content-container">
+            <div class="stats-section scroll-reveal">
+                <h2 class="stats-section-title">Key Stats</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="20000000">0</div>
+                        <div class="stat-label">Annual Procedures</div>
+                        <div class="stat-caption">Estimated surgeries per year using electrosurgical units.</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">Typical Frequency (kHz)</div>
+                        <div class="stat-caption">Typical operating frequency of ESU cutting/coagulation modes.</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="2">0</div>
+                        <div class="stat-label">Thermal Spread (mm)</div>
+                        <div class="stat-caption">Approximate average lateral thermal damage.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                        </svg>
+                    </div>
+                    <h2>Anatomy & Physiology</h2>
+                </div>
+                <img src="electroooo.jpg" alt="Soft tissue structure showing cellular composition" class="content-image">
+                <p><strong>Tissue Composition:</strong> Soft tissues consist of cells (70-80% water), extracellular matrix, blood vessels, and proteins. When high-frequency electrical current (300kHz-3MHz) passes through tissue, electrical resistance converts electrical energy into thermal energy (Joule heating). The high frequency prevents muscle and nerve stimulation that would occur at lower frequencies (50-60 Hz), making the procedure safe for surgical use (Massarweh et al., 2006).</p>
+                <p><strong>Cutting Mechanism:</strong> In cutting mode, continuous high-frequency current creates intense localized heating (>100°C) at the active electrode, causing intracellular water to rapidly vaporize. This creates steam that expands and explodes cells, resulting in precise tissue division with minimal thermal damage to surrounding tissue (typically 0.1-0.5mm) (Massarweh et al., 2006).</p>
+                <p><strong>Coagulation Mechanism:</strong> In coagulation mode, interrupted (modulated) waveforms produce lower average power but higher peak voltages. This causes slower, more controlled heating (60-90°C), which denatures proteins in vessel walls and blood, forming a seal. The heat causes collagen shrinkage and protein cross-linking, creating hemostatic plugs that stop bleeding (Massarweh et al., 2006).</p>
+                <p><strong>Current Path:</strong> In monopolar mode, current flows from the active electrode (surgical instrument) through the patient's body to a large return electrode (grounding pad), concentrating energy at the small active electrode. In bipolar mode, current flows only between two closely spaced electrodes, limiting the effect to tissue between them (Massarweh et al., 2006).</p>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h2>Must-Know Information</h2>
+                </div>
+                <ul>
+                    <li><strong>Frequency Range:</strong> High-frequency alternating current (300kHz-3MHz) prevents neuromuscular stimulation; frequencies above 100kHz do not cause muscle contraction or nerve depolarization, making surgery safe (Massarweh et al., 2006)</li>
+                    <li><strong>Cutting Mode:</strong> Continuous, unmodulated sinusoidal waveform produces rapid, intense heating (>100°C) causing cell vaporization and precise tissue division with minimal bleeding (Massarweh et al., 2006)</li>
+                    <li><strong>Coagulation Mode:</strong> Modulated (interrupted) waveform with high peak voltage creates controlled heating (60-90°C) that denatures proteins, seals vessels, and achieves hemostasis (Massarweh et al., 2006)</li>
+                    <li><strong>Blend Modes:</strong> Combination waveforms provide both cutting and coagulation simultaneously, useful for procedures requiring hemostasis during dissection (Massarweh et al., 2006)</li>
+                    <li><strong>Monopolar Configuration:</strong> Current flows from small active electrode through patient to large return electrode (grounding pad); concentrates energy for cutting/coagulation at surgical site (Odell, 2013)</li>
+                    <li><strong>Bipolar Configuration:</strong> Current flows only between two closely spaced electrodes on the instrument; safer, more controlled, ideal for delicate procedures and vessel sealing (Odell, 2013)</li>
+                    <li><strong>Safety Systems:</strong> Return electrode monitoring (REM) detects poor pad contact and prevents burns; tissue sensing adjusts power automatically; isolated output circuits prevent alternate site burns (Odell, 2013)</li>
+                    <li><strong>Power Settings:</strong> Typically 20-300W for cutting, 10-100W for coagulation; power must be adjusted based on tissue type, instrument size, and surgical technique (Massarweh et al., 2006)</li>
+                </ul>
+            </div>
+
+            
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 9V7h-2V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-2h2v-2h-2v-2h2v-2h-2V9h2zm-4 10H4V5h14v14zM6 13h5v4H6zm6-6h4v3h-4zM6 7h5v5H6zm6 4h4v6h-4z"/>
+                        </svg>
+                    </div>
+                    <h2>Base Technology / Instrumentation</h2>
+                </div>
+                <img src="insideelectro.png" alt="Electrosurgical unit generator and instrumentation" class="content-image">
+                <p><strong>How Electrosurgical Components Work:</strong></p>
+                <ul>
+                    <li><strong>RF Generator:</strong> Oscillator circuits generate high-frequency AC (300kHz-3MHz) from DC power supply. Power amplifiers control output power (typically 1-400W). Waveform modulation circuits create cutting (continuous), coagulation (modulated), or blend waveforms. Microprocessors monitor output, impedance, and safety parameters (Odell, 2013).</li>
+                    <li><strong>Active Electrode:</strong> Surgical instruments (scalpels, forceps, loops, needles) that deliver concentrated electrical energy to tissue. Small surface area creates high current density, producing intense localized heating. Instruments may be reusable (sterilizable) or disposable (Massarweh et al., 2006).</li>
+                    <li><strong>Return Electrode (Grounding Pad):</strong> Large surface area pad (typically 100-200 cm²) placed on patient's skin (thigh, back) provides low-impedance return path for monopolar current. Large area prevents heating at return site. Modern split-pad systems with return electrode monitoring (REM) detect poor contact and prevent burns (Odell, 2013).</li>
+                    <li><strong>Waveform Generation:</strong> Cutting uses pure sinusoidal waveform; coagulation uses amplitude-modulated waveform with high peak voltages; blend modes combine both. Modulation frequency (typically 20-50kHz) controls coagulation characteristics (Massarweh et al., 2006).</li>
+                    <li><strong>Power Control:</strong> Closed-loop feedback systems monitor tissue impedance and adjust power automatically. Tissue impedance changes as it desiccates (increases), requiring power adjustment. Advanced units use tissue sensing to optimize energy delivery (Odell, 2013).</li>
+                    <li><strong>Safety Monitoring:</strong> Return electrode monitoring (REM) measures impedance between split pad sections; high impedance indicates poor contact and triggers alarm/shutdown. Isolated output circuits prevent alternate site burns. Current monitoring detects stray current paths (Odell, 2013).</li>
+                    <li><strong>Smoke Evacuation:</strong> Surgical smoke (plume) contains potentially harmful particles, viruses, and chemicals. Integrated or separate smoke evacuation systems use ULPA filters and negative pressure to remove smoke from surgical field, protecting staff from inhalation hazards (Ulmer, 2008).</li>
+                    <li><strong>Foot Pedal/Hand Controls:</strong> Surgeon controls power delivery through foot pedals (cutting/coagulation) or handpiece buttons, allowing precise control during procedures (Massarweh et al., 2006).</li>
+                </ul>
+            </div>
+
+            <div class="two-column-grid">
+                <div class="content-block scroll-reveal">
+                    <div class="content-block-header">
+                        <div class="content-block-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                        </div>
+                        <h2>Advantages</h2>
+                    </div>
+                    <ul>
+                        <li><strong>Precise Cutting:</strong> Electrosurgical cutting provides precise tissue division with minimal mechanical trauma, allowing delicate dissection in confined spaces (Massarweh et al., 2006)</li>
+                        <li><strong>Hemostasis:</strong> Simultaneous coagulation during cutting creates a relatively bloodless surgical field, reducing blood loss and improving visualization (Massarweh et al., 2006)</li>
+                        <li><strong>Speed and Efficiency:</strong> Faster than traditional scalpel techniques, reducing operative time and patient exposure to anesthesia (Massarweh et al., 2006)</li>
+                        <li><strong>Versatility:</strong> Multiple modes (cut, coagulate, blend) and power settings allow adaptation to various tissue types and surgical procedures (Odell, 2013)</li>
+                        <li><strong>Minimal Thermal Spread:</strong> Modern units with tissue sensing limit thermal damage to 0.1-0.5mm, preserving surrounding healthy tissue (Odell, 2013)</li>
+                        <li><strong>Cost-Effective:</strong> Reusable instruments and efficient energy use make electrosurgery more economical than alternatives like lasers or ultrasonic devices (Massarweh et al., 2006)</li>
+                        <li><strong>Laparoscopic Compatibility:</strong> Essential for minimally invasive surgery, enabling cutting and coagulation through small incisions (Massarweh et al., 2006)</li>
+                    </ul>
+                </div>
+
+                <div class="content-block scroll-reveal">
+                    <div class="content-block-header">
+                        <div class="content-block-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                            </svg>
+                        </div>
+                        <h2>Limitations</h2>
+                    </div>
+                    <ul>
+                        <li><strong>Burn Risks:</strong> Return electrode burns occur with poor pad contact; alternate site burns from current concentration; direct coupling burns from contact with other metal instruments (Odell, 2013)</li>
+                        <li><strong>Electromagnetic Interference (EMI):</strong> RF energy can interfere with pacemakers, ICDs, and monitoring equipment; requires careful management in patients with implanted devices (Russo et al., 2017)</li>
+                        <li><strong>Surgical Smoke:</strong> Plume contains potentially harmful particles, viruses (including HPV), and toxic chemicals; requires proper evacuation and filtration systems (Ulmer, 2008)</li>
+                        <li><strong>Tissue Damage:</strong> Excessive power or prolonged application causes thermal necrosis, delayed healing, and increased infection risk (Massarweh et al., 2006)</li>
+                        <li><strong>Learning Curve:</strong> Requires training to understand power settings, tissue effects, and safety protocols; improper use can cause complications (Odell, 2013)</li>
+                        <li><strong>Not Suitable for All Tissues:</strong> Less effective on very dense or calcified tissue; may cause excessive charring on fatty tissue (Massarweh et al., 2006)</li>
+                        <li><strong>Explosion Risk:</strong> In presence of flammable gases (bowel gas, oxygen-enriched environments), sparks can cause explosions; requires proper ventilation (Odell, 2013)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                        </svg>
+                    </div>
+                    <h2>Principal Applications</h2>
+                </div>
+                <img src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=800&h=400&fit=crop" alt="Electrosurgical unit in operating room application" class="content-image">
+                <ul>
+                    <li><strong>General Surgery:</strong> Tissue dissection, hemostasis, and vessel sealing in open and laparoscopic procedures; essential for cholecystectomy, appendectomy, hernia repair, and bowel surgery (Massarweh et al., 2006)</li>
+                    <li><strong>Gynecological Surgery:</strong> Hysterectomy, myomectomy, ovarian cyst removal, endometrial ablation, and LEEP (Loop Electrosurgical Excision Procedure) for cervical dysplasia (Massarweh et al., 2006)</li>
+                    <li><strong>Dermatology:</strong> Removal of skin lesions, warts, and benign growths; electrodessication for superficial lesions; precise control minimizes scarring (Massarweh et al., 2006)</li>
+                    <li><strong>Laparoscopic/Minimally Invasive Surgery:</strong> Critical for cutting and coagulation through small incisions; enables procedures like laparoscopic cholecystectomy, colectomy, and nephrectomy (Massarweh et al., 2006)</li>
+                    <li><strong>Urological Surgery:</strong> Transurethral resection of prostate (TURP), bladder tumor resection, and kidney procedures (Massarweh et al., 2006)</li>
+                    <li><strong>Orthopedic Surgery:</strong> Soft tissue release, hemostasis during joint replacement, and arthroscopic procedures (Massarweh et al., 2006)</li>
+                    <li><strong>ENT (Ear, Nose, Throat):</strong> Tonsillectomy, adenoidectomy, nasal polypectomy, and laryngeal procedures (Massarweh et al., 2006)</li>
+                    <li><strong>Plastic Surgery:</strong> Precise tissue cutting and coagulation in cosmetic and reconstructive procedures (Massarweh et al., 2006)</li>
+                </ul>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/>
+                        </svg>
+                    </div>
+                    <h2>Potential Improvements</h2>
+                </div>
+                <ul>
+                    <li><strong>AI-Powered Control:</strong> Machine learning algorithms analyzing tissue impedance, temperature, and visual feedback could automatically adjust power in real-time for optimal cutting/coagulation with minimal thermal damage (Hsu et al., 2018)</li>
+                    <li><strong>Advanced Smoke Management:</strong> Integrated ULPA/HEPA filtration systems with real-time air quality monitoring; automated smoke detection triggering evacuation; development of "cold" cutting modes that produce less smoke (Ulmer, 2008)</li>
+                    <li><strong>Real-Time Temperature Monitoring:</strong> Infrared sensors or embedded temperature probes providing continuous feedback on tissue temperature, preventing excessive heating and collateral damage (Odell, 2013)</li>
+                    <li><strong>Enhanced Safety Algorithms:</strong> Advanced monitoring systems detecting stray current paths, predicting potential burn sites, and automatically adjusting or shutting down when unsafe conditions detected (Odell, 2013)</li>
+                    <li><strong>Tissue-Specific Modes:</strong> Pre-programmed settings optimized for different tissue types (muscle, fat, vessels, organs) that automatically adjust waveform and power for best results (Massarweh et al., 2006)</li>
+                    <li><strong>Reduced EMI Technology:</strong> Shielding and frequency management systems that minimize electromagnetic interference with pacemakers, monitoring equipment, and other sensitive devices (Russo et al., 2017)</li>
+                    <li><strong>Robotic Integration:</strong> Seamless integration with robotic surgical systems, allowing precise control and automated power adjustment based on force feedback and visual analysis (Hsu et al., 2018)</li>
+                    <li><strong>Energy-Efficient Designs:</strong> Optimized waveforms and power delivery systems that achieve desired tissue effects with lower energy consumption, reducing thermal spread and improving outcomes (Massarweh et al., 2006)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="comparison-section">
+        <div class="comparison-container">
+            <div class="comparison-header scroll-reveal">
+                <h2>1970s vs Today</h2>
+                <p>Advances in electrosurgical technology</p>
+                <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;"><strong>Similarities:</strong> Both eras use high-frequency electrical current to cut and coagulate tissue, require active and return electrodes, and operate on the principle of converting electrical energy to thermal energy. The fundamental mechanism of tissue heating remains unchanged.</p>
+            </div>
+            <div class="comparison-table-wrapper scroll-reveal">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>
+                                <span class="era-badge">1970s</span>
+                                Classic Era
+                            </th>
+                            <th>
+                                <span class="era-badge modern">Today</span>
+                                Modern Era
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Power Control</strong></td>
+                            <td>Manual, fixed settings</td>
+                            <td>Microprocessor-controlled, tissue-responsive feedback systems</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Waveforms</strong></td>
+                            <td>Basic cut and coag modes</td>
+                            <td>Multiple blend modes, vessel sealing, argon beam coagulation</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Safety Features</strong></td>
+                            <td>Minimal monitoring</td>
+                            <td>Return electrode monitoring, tissue sensing, automatic shutoff</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Applications</strong></td>
+                            <td>Primarily open surgery</td>
+                            <td>Laparoscopic, robotic, endoscopic, specialized surgical platforms</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Smoke Management</strong></td>
+                            <td>No specific solutions</td>
+                            <td>Integrated smoke evacuation, ULPA filtration, surgical plume management</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div style="text-align: center;" class="scroll-reveal">
+                <a href="index.html" class="back-to-home">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                    </svg>
+                    Back to Home
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+                <span>Biomedical Technology Board</span>
+            </div>
+            <p>BI3015 — School of Engineering and Science • Tecnológico de Monterrey</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

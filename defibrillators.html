@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Defibrillators - Biomedical Technology Board">
+    <title>Defibrillators | Biomedical Technology Board</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body style="opacity: 0; transition: opacity 0.4s ease;">
+    <div class="page-transition-overlay"></div>
+    
+    <div class="animated-bg">
+        <div class="floating-blob blob-1"></div>
+        <div class="floating-blob blob-2"></div>
+        <div class="floating-blob blob-3"></div>
+    </div>
+    
+    <div id="particles-container"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+                <span>BioMed Tech</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pacemakers.html">Pacemakers</a></li>
+                <li><a href="defibrillators.html" class="active">Defibrillators</a></li>
+                <li><a href="electrosurgery.html">Electrosurgery</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="hero-shapes">
+            <div class="hero-shape hero-shape-1"></div>
+            <div class="hero-shape hero-shape-2"></div>
+            <div class="hero-shape hero-shape-3"></div>
+            <div class="hero-shape hero-shape-4"></div>
+        </div>
+        <div class="page-hero-content">
+            <h1>Defibrillators</h1>
+            <p>Restoring life through electrical intervention</p>
+        </div>
+    </section>
+
+    <section class="hero-image-section">
+        <div class="hero-image-container scroll-reveal">
+            <img src="desfib.jpg" alt="AED defibrillator in emergency setting">
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="content-container">
+            <div class="stats-section scroll-reveal">
+                <h2 class="stats-section-title">Key Stats</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="70">0</div>
+                        <div class="stat-label">AED Survival Increase (%)</div>
+                        <div class="stat-caption">Chance of survival when defibrillated within the first minutes.</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="300000">0</div>
+                        <div class="stat-label">ICD Annual Implants</div>
+                        <div class="stat-caption">Implantable cardioverter-defibrillators implanted each year.</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="200">0</div>
+                        <div class="stat-label">Shock Energy (J)</div>
+                        <div class="stat-caption">Typical biphasic shock energy used in modern AEDs.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                        </svg>
+                    </div>
+                    <h2>Anatomy & Physiology</h2>
+                </div>
+                <img src="https://images.unsplash.com/photo-1530497610245-94d3c16cda28?w=800&h=400&fit=crop" alt="Heart rhythm monitoring showing ventricular fibrillation" class="content-image">
+                <p><strong>Cardiac Arrhythmias:</strong> <strong>Ventricular fibrillation (VF)</strong> and <strong>ventricular tachycardia (VT)</strong> are life-threatening arrhythmias where the ventricles contract chaotically or too rapidly, preventing effective blood pumping. In VF, electrical activity becomes completely disorganized with multiple competing wavefronts, causing the heart to quiver rather than contract (Zipes & Jalife, 2018). In VT, rapid, regular ventricular contractions (>100 bpm) reduce cardiac output because the ventricles don't have time to fill properly (Al-Khatib et al., 2018).</p>
+                <p><strong>Defibrillation Mechanism:</strong> Defibrillators deliver a high-energy electrical shock (typically 150-360 joules) through the chest wall or directly to the heart. This electrical current depolarizes a critical mass of myocardial cells simultaneously, creating a brief period of electrical silence (Zipes & Jalife, 2018). This allows the heart's natural pacemaker (SA node) to resume control and re-establish organized, coordinated electrical activity. The shock must be delivered within minutes of cardiac arrest, as brain damage begins after 4-6 minutes without blood flow (Neumar et al., 2015).</p>
+                <p><strong>External vs. Implantable:</strong> External defibrillators (AEDs, manual defibrillators) are used for sudden cardiac arrest. Implantable cardioverter-defibrillators (ICDs) continuously monitor heart rhythm and automatically deliver shocks when dangerous arrhythmias are detected, providing 24/7 protection for high-risk patients (Al-Khatib et al., 2018).</p>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h2>Must-Know Information</h2>
+                </div>
+                <ul>
+                    <li><strong>Energy Delivery:</strong> Defibrillators deliver high-energy electrical shocks (150-360J for external, 10-40J for internal ICDs) to depolarize the entire myocardium and terminate life-threatening arrhythmias (Zipes & Jalife, 2018)</li>
+                    <li><strong>Waveform Technology:</strong> Modern biphasic waveforms reverse polarity mid-shock, requiring less energy (150-200J) than older monophasic waveforms (360J) while achieving higher success rates (Glover et al., 2008)</li>
+                    <li><strong>Automated External Defibrillators (AEDs):</strong> Portable devices with voice prompts and visual instructions that analyze heart rhythm and guide laypersons through defibrillation, making life-saving treatment accessible to the public (Neumar et al., 2015)</li>
+                    <li><strong>Implantable Cardioverter-Defibrillators (ICDs):</strong> Continuously monitor heart rhythm, automatically detect VT/VF, and deliver shocks internally. Can also provide anti-tachycardia pacing (ATP) to terminate some arrhythmias without shocks (Al-Khatib et al., 2018)</li>
+                    <li><strong>Time Sensitivity:</strong> Survival decreases by 7-10% per minute without defibrillation; early defibrillation (<3 minutes) is critical for survival from sudden cardiac arrest (Neumar et al., 2015)</li>
+                    <li><strong>Indications:</strong> Used for ventricular fibrillation, pulseless ventricular tachycardia, and in high-risk patients (prior cardiac arrest, heart failure, genetic arrhythmia syndromes) for prevention (Al-Khatib et al., 2018)</li>
+                    <li><strong>Safety:</strong> Modern devices include impedance monitoring, charge time indicators, and safety interlocks to prevent accidental shocks (Neumar et al., 2015)</li>
+                </ul>
+            </div>
+
+            
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 9V7h-2V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-2h2v-2h-2v-2h2v-2h-2V9h2zm-4 10H4V5h14v14zM6 13h5v4H6zm6-6h4v3h-4zM6 7h5v5H6zm6 4h4v6h-4z"/>
+                        </svg>
+                    </div>
+                    <h2>Base Technology / Instrumentation</h2>
+                </div>
+                <img src="dedd.png" alt="Defibrillator internal electronics and capacitor system" class="content-image">
+                <p><strong>How Defibrillator Components Work:</strong></p>
+                <ul>
+                    <li><strong>Energy Storage System:</strong> High-voltage capacitors (typically 200-400 microfarads) store electrical energy from batteries. The capacitor charges to 2000-5000 volts over 5-15 seconds, then discharges in milliseconds through the patient. Biphasic defibrillators use switching circuits to reverse current direction mid-shock (Glover et al., 2008).</li>
+                    <li><strong>ECG Analysis Algorithms:</strong> Microprocessors analyze ECG signals using algorithms that detect QRS complexes, measure heart rate, and identify irregular patterns. For AEDs, algorithms like "shock advisory" analyze rhythm characteristics (amplitude, frequency, regularity) to determine if shockable rhythm (VF/VT) is present (Neumar et al., 2015).</li>
+                    <li><strong>Electrodes and Pads:</strong> Self-adhesive pads (external) or lead electrodes (internal ICD) provide electrical contact. Pad placement (anterolateral or anteroposterior) affects current path through heart. Conductive gel ensures low impedance contact. ICD leads have sensing electrodes to detect rhythm and shocking coils to deliver energy (Zipes & Jalife, 2018).</li>
+                    <li><strong>Arrhythmia Detection Circuits:</strong> ICDs continuously monitor R-R intervals, detecting rapid rates (>170-200 bpm) and irregular patterns. Rate zones distinguish between VT (treatable with ATP or shock) and VF (requires immediate shock). Morphology analysis distinguishes VT from supraventricular tachycardia (Swerdlow et al., 2017).</li>
+                    <li><strong>Charging and Delivery System:</strong> High-voltage transformers and rectifiers convert battery voltage to charging voltage. Discharge switches (IGBTs or SCRs) control precise energy delivery. Impedance measurement ensures proper pad contact and calculates delivered energy (Glover et al., 2008).</li>
+                    <li><strong>Telemetry (ICDs):</strong> Radiofrequency communication allows remote monitoring of device status, stored arrhythmia episodes, and programming adjustments without surgery (Varma et al., 2015).</li>
+                    <li><strong>Battery System:</strong> Lithium batteries power both external defibrillators and ICDs. ICD batteries last 5-7 years depending on shock frequency; external devices use rechargeable or replaceable batteries (Al-Khatib et al., 2018).</li>
+                </ul>
+            </div>
+
+            <div class="two-column-grid">
+                <div class="content-block scroll-reveal">
+                    <div class="content-block-header">
+                        <div class="content-block-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                        </div>
+                        <h2>Advantages</h2>
+                    </div>
+                    <ul>
+                        <li><strong>Life-Saving Capability:</strong> Defibrillation within 3-5 minutes of cardiac arrest can achieve 50-70% survival rates; each minute of delay reduces survival by 7-10% (Neumar et al., 2015)</li>
+                        <li><strong>24/7 Protection (ICDs):</strong> Implantable devices provide continuous monitoring and automatic treatment, preventing sudden cardiac death in high-risk patients (Al-Khatib et al., 2018)</li>
+                        <li><strong>Public Access:</strong> AEDs enable laypersons to provide life-saving treatment before EMS arrival, dramatically improving outcomes in public settings (Neumar et al., 2015)</li>
+                        <li><strong>Biphasic Technology:</strong> More efficient waveforms require less energy, reducing myocardial damage and improving success rates compared to monophasic shocks (Glover et al., 2008)</li>
+                        <li><strong>Automated Analysis:</strong> AED algorithms reduce operator error and decision-making time, enabling faster treatment (Neumar et al., 2015)</li>
+                        <li><strong>Multiple Treatment Options:</strong> ICDs can use anti-tachycardia pacing (ATP) to terminate some arrhythmias painlessly before resorting to shocks (Al-Khatib et al., 2018)</li>
+                        <li><strong>Remote Monitoring:</strong> ICD telemetry allows early detection of problems and arrhythmia episodes without clinic visits (Varma et al., 2015)</li>
+                    </ul>
+                </div>
+
+                <div class="content-block scroll-reveal">
+                    <div class="content-block-header">
+                        <div class="content-block-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                            </svg>
+                        </div>
+                        <h2>Limitations</h2>
+                    </div>
+                    <ul>
+                        <li><strong>Painful Shocks:</strong> ICD shocks are extremely painful and traumatic for conscious patients, causing anxiety and reduced quality of life; inappropriate shocks occur in 10-20% of patients (Sears et al., 2011)</li>
+                        <li><strong>False Positives:</strong> AEDs may incorrectly identify shockable rhythms (artifact, fine VF, asystole misinterpretation), though modern algorithms have reduced this to <2% (Neumar et al., 2015)</li>
+                        <li><strong>Battery Life:</strong> ICD batteries last 5-7 years, requiring replacement surgery; frequent shocks accelerate battery depletion (Al-Khatib et al., 2018)</li>
+                        <li><strong>Lead Complications:</strong> ICD leads can fracture, dislodge, or become infected, requiring complex extraction procedures with significant risks (Wilkoff et al., 2009)</li>
+                        <li><strong>Myocardial Damage:</strong> Repeated high-energy shocks can cause myocardial stunning, contractile dysfunction, and increased mortality (Zipes & Jalife, 2018)</li>
+                        <li><strong>Cost and Access:</strong> High device costs ($25,000-$50,000) and limited AED placement in underserved areas limit access to life-saving treatment (Reynolds et al., 2015)</li>
+                        <li><strong>Time Dependency:</strong> Effectiveness decreases rapidly with time; delays in defibrillation significantly reduce survival chances (Neumar et al., 2015)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                        </svg>
+                    </div>
+                    <h2>Principal Applications</h2>
+                </div>
+                <img src="aed5-s1.jpg" alt="Emergency cardiac care and defibrillation procedure" class="content-image">
+                <ul>
+                    <li><strong>Sudden Cardiac Arrest (SCA):</strong> Primary treatment for ventricular fibrillation and pulseless ventricular tachycardia in emergency settings; AEDs deployed in public spaces, airports, schools, and workplaces (Neumar et al., 2015)</li>
+                    <li><strong>Ventricular Tachycardia (VT):</strong> Termination of sustained VT causing hemodynamic compromise; ICDs provide automatic treatment for recurrent episodes (Al-Khatib et al., 2018)</li>
+                    <li><strong>High-Risk Patient Prevention:</strong> ICD implantation in patients with prior cardiac arrest, severe heart failure (EF <35%), genetic arrhythmia syndromes (Long QT, Brugada, ARVC), or high-risk post-MI patients (Al-Khatib et al., 2018)</li>
+                    <li><strong>Long QT Syndrome:</strong> ICDs prevent sudden death in patients with congenital or acquired long QT syndrome who have failed medical therapy or have high-risk features (Al-Khatib et al., 2018)</li>
+                    <li><strong>Cardiac Surgery:</strong> Internal defibrillation paddles used during open-heart surgery to restore rhythm after cardiopulmonary bypass (Zipes & Jalife, 2018)</li>
+                    <li><strong>Emergency Medical Services:</strong> Manual defibrillators in ambulances and emergency departments for advanced life support protocols (Neumar et al., 2015)</li>
+                    <li><strong>Post-Cardiac Arrest Care:</strong> Continuous monitoring and defibrillation capability in ICU settings for patients recovering from cardiac arrest (Neumar et al., 2015)</li>
+                </ul>
+            </div>
+
+            <div class="content-block scroll-reveal">
+                <div class="content-block-header">
+                    <div class="content-block-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/>
+                        </svg>
+                    </div>
+                    <h2>Potential Improvements</h2>
+                </div>
+                <ul>
+                    <li><strong>Painless Defibrillation:</strong> Research into lower-energy waveforms, multi-pulse sequences, and targeted energy delivery could reduce shock pain while maintaining efficacy (Zipes & Jalife, 2018)</li>
+                    <li><strong>AI-Powered Prediction:</strong> Machine learning algorithms analyzing ECG patterns, patient history, and physiological data could predict arrhythmias before they occur, enabling preventive pacing or medication adjustments (Hsu et al., 2018)</li>
+                    <li><strong>Subcutaneous ICDs (S-ICDs):</strong> Leadless systems with electrodes under the skin eliminate transvenous lead complications; current limitations include inability to provide pacing, but future versions may incorporate pacing capability (Weiss et al., 2013)</li>
+                    <li><strong>Wearable Cardioverter Defibrillators (WCDs):</strong> External vests for temporary protection (post-MI, awaiting transplant) that automatically detect and treat arrhythmias; improvements in comfort and battery life needed (Kutyifa et al., 2015)</li>
+                    <li><strong>Smart AED Networks:</strong> GPS-enabled AEDs connected to emergency dispatch systems could direct responders to nearest device and provide real-time status monitoring (Neumar et al., 2015)</li>
+                    <li><strong>Enhanced Detection Algorithms:</strong> Improved ECG analysis using deep learning could reduce inappropriate shocks and false positives, distinguishing between treatable and non-treatable rhythms more accurately (Hsu et al., 2018)</li>
+                    <li><strong>Energy-Efficient Designs:</strong> Optimized waveforms and energy delivery systems could extend battery life, reduce myocardial damage, and improve success rates with lower energy requirements (Glover et al., 2008)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="comparison-section">
+        <div class="comparison-container">
+            <div class="comparison-header scroll-reveal">
+                <h2>1970s vs Today</h2>
+                <p>The transformation of defibrillator technology</p>
+                <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;"><strong>Similarities:</strong> Both eras use high-energy electrical shocks to terminate arrhythmias, require capacitor-based energy storage, and depend on proper electrode placement. The fundamental goal of depolarizing the myocardium remains unchanged.</p>
+            </div>
+            <div class="comparison-table-wrapper scroll-reveal">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>
+                                <span class="era-badge">1970s</span>
+                                Classic Era
+                            </th>
+                            <th>
+                                <span class="era-badge modern">Today</span>
+                                Modern Era
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Size & Portability</strong></td>
+                            <td>Large, cart-mounted hospital equipment</td>
+                            <td>Compact AEDs, wearable vests, implantable ICDs</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Waveform</strong></td>
+                            <td>Monophasic, high energy (360J+)</td>
+                            <td>Biphasic, lower energy, more effective (~150-200J)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Detection</strong></td>
+                            <td>Manual rhythm assessment by physicians</td>
+                            <td>Automated ECG analysis, AI-powered detection, public AED guidance</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Implantable Options</strong></td>
+                            <td>Experimental, very limited</td>
+                            <td>Widespread ICDs, S-ICDs, leadless systems</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Accessibility</strong></td>
+                            <td>Hospital-only, specialist operation</td>
+                            <td>Public AEDs, home devices, wearable options, remote monitoring</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div style="text-align: center;" class="scroll-reveal">
+                <a href="index.html" class="back-to-home">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                    </svg>
+                    Back to Home
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+                <span>Biomedical Technology Board</span>
+            </div>
+            <p>BI3015 — School of Engineering and Science • Tecnológico de Monterrey</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
